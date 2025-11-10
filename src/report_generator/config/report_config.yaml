@@ -1,0 +1,17 @@
+reports:
+  average-rating:
+    agg: brand
+    target:
+      rating: mean
+  full-brand:
+    agg: brand
+    target:
+      rating: mean
+      price: median
+    count: true
+  full-model:
+    agg: name
+    target:
+      rating: mean
+      price: median
+    count: true

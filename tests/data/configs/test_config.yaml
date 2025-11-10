@@ -1,0 +1,7 @@
+reports:
+  test:
+    agg: brand
+    target:
+      rating: mean
+      price: median
+    count: true
